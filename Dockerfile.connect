@@ -1,0 +1,3 @@
+FROM quay.io/debezium/connect:3.7.1.Final
+# Add Confluent's Avro converter, which Debezium does not include
+COPY --from=confluentinc/cp-schema-registry:8.0.0 /usr/share/java/kafka-serde-tools/ /kafka/connect/avro-converter/

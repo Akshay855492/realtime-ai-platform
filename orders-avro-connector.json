@@ -1,0 +1,25 @@
+{
+  "name": "orders-avro",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "app",
+    "database.password": "app",
+    "database.dbname": "marketplace",
+    "topic.prefix": "shopv2",
+    "plugin.name": "pgoutput",
+    "table.include.list": "public.orders,public.payments",
+    "publication.autocreate.mode": "filtered",
+    "decimal.handling.mode": "string",
+    "snapshot.mode": "initial",
+    "slot.name": "orders_avro",
+    "key.converter": "io.confluent.connect.avro.AvroConverter",
+    "key.converter.schema.registry.url": "http://schema-registry:8081",
+    "value.converter": "io.confluent.connect.avro.AvroConverter",
+    "value.converter.schema.registry.url": "http://schema-registry:8081",
+    "topic.creation.default.partitions": "3",
+    "topic.creation.default.replication.factor": "1",
+    "topic.creation.default.retention.ms": "604800000"
+  }
+}
