@@ -1,0 +1,17 @@
+{
+  "name": "orders-connector",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "app",
+    "database.password": "app",
+    "database.dbname": "marketplace",
+    "topic.prefix": "shop",
+    "plugin.name": "pgoutput",
+    "table.include.list": "public.orders,public.payments",
+    "publication.autocreate.mode": "filtered",
+    "decimal.handling.mode": "string",
+    "snapshot.mode": "initial"
+  }
+}
