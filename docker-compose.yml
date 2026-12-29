@@ -67,3 +67,4 @@ services:
       STATUS_STORAGE_TOPIC: connect-status
       CONNECT_KEY_CONVERTER_SCHEMAS_ENABLE: "false"
       CONNECT_VALUE_CONVERTER_SCHEMAS_ENABLE: "false"
+

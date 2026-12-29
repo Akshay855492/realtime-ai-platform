@@ -37,7 +37,7 @@
             <argument>-Dorg.slf4j.simpleLogger.defaultLogLevel=warn</argument>
             <argument>-classpath</argument>
             <classpath/>
-            <argument>com.example.flink.OrderValidationJob</argument>
+            <argument>com.example.flink.OrderPaymentJoinJob</argument>
           </arguments>
         </configuration>
       </plugin>
